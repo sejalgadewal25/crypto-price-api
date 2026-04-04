@@ -1,24 +1,26 @@
-# README
+# Crypto Price API
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+## Features
+- Fetch crypto prices using CoinGecko API
+- Background job using Sidekiq
+- Caching using Rails cache
+- RSpec test coverage
 
-Things you may want to cover:
+## API Endpoint
+GET /prices/:symbol
 
-* Ruby version
+Example:
+GET /prices/bitcoin
 
-* System dependencies
+Response:
+{
+  "symbol": "bitcoin",
+  "price": 45000
+}
 
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+## Tech Stack
+- Ruby on Rails
+- Sidekiq
+- Redis
+- HTTParty
+- RSpec
