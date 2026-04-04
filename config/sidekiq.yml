@@ -1,0 +1,6 @@
+:concurrency: 5
+
+:schedule:
+  fetch_crypto_price_job:
+    cron: "* * * * *"   # every minute
+    class: FetchCryptoPriceJob
